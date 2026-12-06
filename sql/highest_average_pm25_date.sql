@@ -1,0 +1,1 @@
+select sampling_date,AVG(pm25) as average_pm25 from air_quality group by sampling_date order by average_pm25 desc limit 1;
