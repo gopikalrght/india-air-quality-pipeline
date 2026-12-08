@@ -1,10 +1,9 @@
 # India Air Quality Data Pipeline
 
-An end-to-end beginner data engineering project that ingests Indian air-quality data,
-cleans and validates it using Python, stores it in SQLite, and answers analytical
-questions using SQL.
+An end-to-end beginner data engineering project that ingests Indian air-quality data, cleans and validates it using Python, stores it in SQLite, and answers analytical questions using SQL.
 
 ## Objective
+
 Build a simple, reproducible data pipeline to demonstrate:
 - Data ingestion
 - Data cleaning
@@ -14,25 +13,34 @@ Build a simple, reproducible data pipeline to demonstrate:
 - Git/GitHub workflow
 
 ## Planned Pipeline
+
 Raw CSV data → Python/Pandas cleaning → Data-quality checks → SQLite database → SQL analysis
 
 ## Skills Demonstrated
+
 - Python
 - Pandas
 - SQL
 - SQLite
 - Data cleaning
 - Data-quality validation
-- Data modelling
 - Git/GitHub
 - Documentation
 
 ## Planned SQL Questions
-1. Which cities have the highest average AQI?
-2. Which cities have the most polluted days?
-3. How does AQI change month-wise?
-4. Which pollutant has the highest average value?
-5. Which cities have frequent missing pollutant readings?
-6. Which dates had the worst air quality?
-7. Which cities improved or worsened over time?
-8. Which cities fall into poor, moderate, and severe AQI categories?
+
+1. Which locations have the highest average PM2.5?
+2. Which dates have the highest average PM2.5?
+3. How does average PM2.5 change month-wise?
+4. Which pollutants have the highest average concentrations?
+5. Which locations have frequent missing pollutant readings?
+6. Which dates recorded the highest pollutant concentrations?
+7. How do pollutant levels vary across monitoring locations?
+
+## SQL Analysis
+
+1. Top 10 locations by average PM2.5
+2. Date with the highest average PM2.5
+3. Station with the highest average PM2.5
+
+These queries help identify locations and dates with high average PM2.5 concentrations in the dataset.
