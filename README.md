@@ -44,3 +44,10 @@ Raw CSV data → Python/Pandas cleaning → Data-quality checks → SQLite datab
 3. Station with the highest average PM2.5
 
 These queries help identify locations and dates with high average PM2.5 concentrations in the dataset.
+
+### Monthly PM2.5 Trend
+
+The month with the highest average PM2.5 was identified using
+GROUP BY on the month extracted from the sampling date.
+
+This analysis helps understand seasonal pollution patterns.
