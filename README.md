@@ -51,3 +51,10 @@ The month with the highest average PM2.5 was identified using
 GROUP BY on the month extracted from the sampling date.
 
 This analysis helps understand seasonal pollution patterns.
+
+
+### Yearly PM2.5 Trend
+
+The average PM2.5 concentration for each year was calculated by extracting the year from the sampling date and grouping the records using `GROUP BY`.
+
+This analysis helps compare average PM2.5 concentrations across different years and identify the year with the highest average concentration.

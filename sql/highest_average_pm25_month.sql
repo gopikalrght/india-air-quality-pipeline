@@ -3,5 +3,5 @@ SELECT
     AVG(pm25) AS average_pm2_5
 FROM air_quality
 GROUP BY month
-ORDER BY average_pm2_5 DESC
+ORDER BY average_pm2_5 ASC
 LIMIT 1;
