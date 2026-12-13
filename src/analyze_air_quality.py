@@ -4,7 +4,7 @@ PROJECT_DIR = Path(__file__).resolve().parent.parent
 DB_FILE = PROJECT_DIR / "database" / "air_quality.db"
 connection = sqlite3.connect(DB_FILE)
 
-query = PROJECT_DIR / "sql" / "highest_average_pm25_month.sql"
+query = PROJECT_DIR / "sql" / "seasonal_pm25_analysis.sql"
 
 with open(query, "r") as file:
     sql_query = file.read()

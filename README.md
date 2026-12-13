@@ -58,3 +58,15 @@ This analysis helps understand seasonal pollution patterns.
 The average PM2.5 concentration for each year was calculated by extracting the year from the sampling date and grouping the records using `GROUP BY`.
 
 This analysis helps compare average PM2.5 concentrations across different years and identify the year with the highest average concentration.
+
+### Seasonal PM2.5 Analysis
+
+The seasonal analysis shows that Winter recorded the highest average PM2.5 concentration at 91.11, followed by Post-Monsoon at 83.70 and Summer at 64.00. Monsoon recorded the lowest average at 40.56.
+
+Higher winter pollution may be associated with weaker atmospheric mixing and the accumulation of emissions from traffic and industries. During the monsoon, rainfall can help remove airborne particles, contributing to lower PM2.5 concentrations.
+
+These observations are based on the available 2015 dataset and do not establish weather as the sole cause of seasonal differences.
+
+### Dataset Limitation
+
+The dataset contains records only from the year 2015. Therefore, year-wise comparison is limited because data from only one year is available. However, monthly and seasonal analysis is still possible within the available year. Using a multi-year dataset in the future would help identify long-term pollution trends and compare changes across different years.
