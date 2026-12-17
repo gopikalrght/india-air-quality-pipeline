@@ -70,3 +70,14 @@ These observations are based on the available 2015 dataset and do not establish 
 ### Dataset Limitation
 
 The dataset contains records only from the year 2015. Therefore, year-wise comparison is limited because data from only one year is available. However, monthly and seasonal analysis is still possible within the available year. Using a multi-year dataset in the future would help identify long-term pollution trends and compare changes across different years.
+
+### PM2.5 Category Classification and Mean-Median Analysis
+
+Classified PM2.5 readings into five categories: Good, Moderate, Poor, Very Poor and Severe using SQL `CASE WHEN`. Counted the records in each category and sorted them from highest to lowest frequency.
+
+Loaded the cleaned CSV using Pandas and calculated the mean and median of the PM2.5 column.
+
+- Mean PM2.5: 64.89
+- Median PM2.5: 62.00
+
+The mean PM2.5 value (64.89) is higher than the median (62.00), suggesting that higher PM2.5 readings may be pulling the average upward. This may indicate a positively skewed distribution.
