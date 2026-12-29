@@ -81,3 +81,18 @@ Loaded the cleaned CSV using Pandas and calculated the mean and median of the PM
 - Median PM2.5: 62.00
 
 The mean PM2.5 value (64.89) is higher than the median (62.00), suggesting that higher PM2.5 readings may be pulling the average upward. This may indicate a positively skewed distribution.
+
+### PM2.5 Outlier Analysis Using the IQR Method
+
+The IQR method was used to identify outliers in the PM2.5 column.
+
+- Q1: 39.0
+- Q3: 86.0
+- IQR: 47.0
+- Lower limit: -31.5
+- Upper limit: 156.5
+- Total outliers: 7
+
+All seven outliers were above the upper limit of 156.5, indicating unusually high PM2.5 readings.
+
+This supports the earlier observation that the mean (64.89) is higher than the median (62.00). These higher readings may pull the mean upward, suggesting a positively skewed distribution.
