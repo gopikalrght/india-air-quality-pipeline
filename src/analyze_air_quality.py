@@ -29,3 +29,24 @@ upper_limit = q3 + 1.5 * iqr
 upper_outliers=(df["pm25"] > upper_limit).sum()
 total_outliers=lower_outliers+upper_outliers
 print(q1,q3,iqr,lower_limit,upper_limit,total_outliers)
+missing=df["pm25"].isnull().sum()
+print(missing)
+total_records = len(df)
+missing_percentage = (missing / total_records) * 100
+
+print("Total records:", total_records)
+print("Missing percentage:", missing_percentage)
+df["city_clean"] = df["city"].str.strip().str.title()
+
+city_count = df.groupby("city_clean")["pm25"].apply(
+    lambda x: x.isnull().sum()
+)
+
+print(city_count)
+df["sampling_date"] = pd.to_datetime(df["sampling_date"])
+df["month"] = df["sampling_date"].dt.month
+month_count = df.groupby("month")["pm25"].apply(
+    lambda x: x.isnull().sum()
+)
+
+print(month_count)

@@ -96,3 +96,21 @@ The IQR method was used to identify outliers in the PM2.5 column.
 All seven outliers were above the upper limit of 156.5, indicating unusually high PM2.5 readings.
 
 This supports the earlier observation that the mean (64.89) is higher than the median (62.00). These higher readings may pull the mean upward, suggesting a positively skewed distribution.
+
+### Missing Data Analysis
+
+The cleaned dataset contains 2,497 records, of which 1,857 PM2.5 values (74.37%) are missing. Only 640 records (25.63%) contain available PM2.5 measurements.
+
+The city-wise analysis shows that Kolkata has the highest number of missing readings (714). Barrackpore, Durgapur and Howrah have no missing PM2.5 values.
+
+Missing readings occur in all 12 months, with monthly counts ranging from 126 to 178.
+
+**Handling of Missing Values:**
+
+Missing PM2.5 values were preserved as NULL/NaN rather than being removed or replaced with estimated values. This maintains the original records without introducing artificial measurements.
+
+**Impact on Statistical Analysis:**
+
+Pandas excludes missing values when calculating the mean, median, quartiles and IQR. Therefore, the previously calculated mean (64.89), median (62.00) and IQR (47.00) are based on the 640 available PM2.5 readings, not all 2,497 records.
+
+Since 74.37% of the PM2.5 readings are missing, these statistics may not fully represent the entire dataset. The uneven distribution of missing values across cities and months may also introduce bias into comparisons.
