@@ -49,4 +49,14 @@ month_count = df.groupby("month")["pm25"].apply(
     lambda x: x.isnull().sum()
 )
 
+city_summary= df.groupby("city_clean").agg(
+    total_records=("pm25","size"),
+    missing_pm25=("pm25",lambda x:x.isna().sum()),
+    available_pm25=("pm25","count")
+)
+
 print(month_count)
+print(city_summary)
+
+mean_pm25=df.groupby("city_clean")["pm25"].mean().dropna()
+print(mean_pm25)

@@ -114,3 +114,9 @@ Missing PM2.5 values were preserved as NULL/NaN rather than being removed or rep
 Pandas excludes missing values when calculating the mean, median, quartiles and IQR. Therefore, the previously calculated mean (64.89), median (62.00) and IQR (47.00) are based on the 640 available PM2.5 readings, not all 2,497 records.
 
 Since 74.37% of the PM2.5 readings are missing, these statistics may not fully represent the entire dataset. The uneven distribution of missing values across cities and months may also introduce bias into comparisons.
+
+### Missing PM2.5 Values and City-wise Average Analysis
+
+A total of 1,857 out of 2,497 PM2.5 readings (74.37%) are missing. Only 640 readings are available, and all of them come from four cities: Barrackpore, Durgapur, Howrah, and Kolkata. The remaining nine cities have no available PM2.5 readings.
+
+The average PM2.5 values were calculated using the available readings for each city. Since most cities have no available data, these averages may not represent PM2.5 conditions across all cities in West Bengal. The missing data limits the representativeness of the analysis.
