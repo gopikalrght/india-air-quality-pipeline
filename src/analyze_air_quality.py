@@ -60,3 +60,21 @@ print(city_summary)
 
 mean_pm25=df.groupby("city_clean")["pm25"].mean().dropna()
 print(mean_pm25)
+
+monthly_available = (
+    df.groupby(["city_clean", "month"])["pm25"]
+    .count()
+    .unstack(fill_value=0)
+)
+print(monthly_available.to_string())
+print(monthly_available)
+
+four_cities = ["Barrackpore", "Durgapur", "Howrah", "Kolkata"]
+
+filtered_df = df[df["city_clean"].isin(four_cities)]
+
+print(filtered_df["city_clean"].unique())
+
+common_month_avg = filtered_df.groupby("city_clean")["pm25"].mean()
+
+print(common_month_avg)

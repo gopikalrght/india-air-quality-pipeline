@@ -120,3 +120,13 @@ Since 74.37% of the PM2.5 readings are missing, these statistics may not fully r
 A total of 1,857 out of 2,497 PM2.5 readings (74.37%) are missing. Only 640 readings are available, and all of them come from four cities: Barrackpore, Durgapur, Howrah, and Kolkata. The remaining nine cities have no available PM2.5 readings.
 
 The average PM2.5 values were calculated using the available readings for each city. Since most cities have no available data, these averages may not represent PM2.5 conditions across all cities in West Bengal. The missing data limits the representativeness of the analysis.
+
+### Comparison Using Common Months
+
+All four cities have available PM2.5 readings in all 12 months of 2015.
+
+- The comparison uses January–December 2015, ensuring that all four cities are compared over the same months.
+- The city-wise average PM2.5 values remain unchanged.
+- The ranking also remains unchanged: Barrackpore, Howrah, Durgapur, and Kolkata.
+
+Since all four cities have readings across the same 12 months, no months needed to be excluded from the comparison.
